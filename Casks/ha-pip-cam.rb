@@ -1,6 +1,6 @@
 cask "ha-pip-cam" do
-  version "0.2.3"
-  sha256 "aee8c42f5d2d98ae1800b8db3eb08bbfdd9e0e4b46f4e1f3aef9c090ec152495"
+  version "0.2.4"
+  sha256 "983a8702fffa2223235eea3acafb38ffc0dc115b0caf7b00d7af81c2579dee05"
 
   url "https://github.com/alexandryasukaitisss-cmd/ha-pip-cam-macos/releases/download/v#{version}/HAPiPCam-#{version}-macos-arm64.zip"
   name "HA PiP Cam"

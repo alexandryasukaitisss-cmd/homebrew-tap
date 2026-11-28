@@ -1,6 +1,6 @@
 cask "worklight" do
-  version "0.2.5"
-  sha256 "4ce7a0abcc22ef12bb47443e605e05d9f887d8e3008fe81dfa7c33c250d9c22c"
+  version "0.2.6"
+  sha256 "abb53017e48a7460bba3afd4bc4377469240941edf5617896799babc73f80577"
 
   url "https://github.com/alexandryasukaitisss-cmd/worklight-macos/releases/download/v#{version}/WorkLight-#{version}-macos-arm64.zip"
   name "WorkLight"
