@@ -1,6 +1,6 @@
 cask "ambientdisplay" do
-  version "0.2.6"
-  sha256 "b6c2e55a2a6f6c9d97bb758d23dbdc25ceac7725563b1aee544c5ac82e3bd500"
+  version "0.2.7"
+  sha256 "789986afc2fdeac1000390103a97c41979b9cbbc4f021a8ce7c9bccc6488f8ba"
 
   url "https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases/download/v#{version}/AmbientDisplay-#{version}-macos-arm64.zip"
   name "AmbientDisplay"

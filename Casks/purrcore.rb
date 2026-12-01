@@ -1,6 +1,6 @@
 cask "purrcore" do
-  version "0.6.5"
-  sha256 "53a4a0002ad0583cd61135afdd690c61f2f8c27f3df0ed1a9c23ac5b6a4b6750"
+  version "0.7.1"
+  sha256 "36c7f086118fbb991ef6b7a1799b7393cca272f3009b518b6480029708af1838"
 
   url "https://github.com/alexandryasukaitisss-cmd/purrcore/releases/download/v#{version}/PurrCore-#{version}-macos-arm64.zip"
   name "PurrCore"
