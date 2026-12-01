@@ -7,7 +7,7 @@ on:
 
 jobs:
   syntax:
-    runs-on: macos-15
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Check Ruby syntax for all Casks
