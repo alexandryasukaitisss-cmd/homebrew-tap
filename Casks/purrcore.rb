@@ -4,7 +4,7 @@ cask "purrcore" do
 
   url "https://github.com/alexandryasukaitisss-cmd/purrcore/releases/download/v#{version}/PurrCore-#{version}-macos-arm64.zip"
   name "PurrCore"
-  desc "Native macOS menu bar monitor with running pet, USB-C/Thunderbolt port map, and EDID/Dock diagnostics"
+  desc "Keep your own pet running in your macOS menu bar + CPU/GPU/RAM/SSD & USB-C/EDID monitor"
   homepage "https://github.com/alexandryasukaitisss-cmd/purrcore"
 
   depends_on macos: ">= :sonoma"
