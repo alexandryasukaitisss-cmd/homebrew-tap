@@ -1,10 +1,10 @@
 cask "purrcore" do
-  version "0.7.2"
-  sha256 "4fc8ea44a9fbb162dfa7b14be76daae7912f5de430ccdd22d312d515e852602e"
+  version "0.7.3"
+  sha256 "96e513c02964feada060e7cfef49cf1554fba64a5e15b3d3cc00aa3aab7dd988"
 
   url "https://github.com/alexandryasukaitisss-cmd/purrcore/releases/download/v#{version}/PurrCore-#{version}-macos-arm64.zip"
   name "PurrCore"
-  desc "Lightweight native macOS menu bar CPU, RAM, and per-core monitor with a running cat"
+  desc "Native macOS menu bar monitor with running pet, USB-C/Thunderbolt port map, and EDID/Dock diagnostics"
   homepage "https://github.com/alexandryasukaitisss-cmd/purrcore"
 
   depends_on macos: ">= :sonoma"
