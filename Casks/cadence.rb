@@ -1,10 +1,10 @@
 cask "cadence" do
-  version "0.3.0"
-  sha256 "e2c7594e53509a0a54056f269b042fb7f85aa22e3e0837b80beb875283607ff9"
+  version "0.4.1"
+  sha256 "cf12ebc12df8b42c0e2e7494c007caa5fabda4e13ee6c8a26035aee07b50fb3c"
 
   url "https://github.com/alexandryasukaitisss-cmd/cadence-macos/releases/download/v#{version}/Cadence-#{version}-macos-arm64.zip"
   name "Cadence"
-  desc "Native macOS menu bar Apple Music controller with instant lyrics, favorites, and zero idle wakeups"
+  desc "Native macOS workspace for Apple Music and RSS podcasts with unified queue"
   homepage "https://github.com/alexandryasukaitisss-cmd/cadence-macos"
 
   depends_on macos: ">= :sonoma"
