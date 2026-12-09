@@ -5,10 +5,10 @@ cask "raptor-macos" do
   sha256 arm:   "855aed3b974b0089161e2994a6135ed16fd2224a7c1a28717ddf358f7f6ad7a9",
          intel: "e00fcf7bdf9edb2f95c81290be69355b84c054ac6a42709f032822d342fe29b3"
 
-  url "https://github.com/alexandryasukaitisss-cmd/raptor-macos/releases/download/v#{version}/Raptor-v#{version}-macos-#{arch}.zip"
+  url "https://github.com/aliaksandryasiukatsis/raptor-macos/releases/download/v#{version}/Raptor-v#{version}-macos-#{arch}.zip"
   name "Raptor"
   desc "Calm, lightweight native macOS companion for Rex terminal sessions, Hermes Agent, and local models"
-  homepage "https://github.com/alexandryasukaitisss-cmd/raptor-macos"
+  homepage "https://github.com/aliaksandryasiukatsis/raptor-macos"
 
   auto_updates true
   depends_on macos: ">= :sequoia"

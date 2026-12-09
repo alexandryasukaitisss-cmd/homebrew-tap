@@ -2,10 +2,10 @@ cask "worklight" do
   version "0.2.7"
   sha256 "ae26e6119c77b725484f4d71dc374be32126ee967729747f3e514b13cd5f46d7"
 
-  url "https://github.com/alexandryasukaitisss-cmd/worklight-macos/releases/download/v#{version}/WorkLight-#{version}-macos-arm64.zip"
+  url "https://github.com/aliaksandryasiukatsis/worklight-macos/releases/download/v#{version}/WorkLight-#{version}-macos-arm64.zip"
   name "WorkLight"
   desc "Native macOS menu bar On-Air / Busy Light controller for Home Assistant RGB lamps"
-  homepage "https://github.com/alexandryasukaitisss-cmd/worklight-macos"
+  homepage "https://github.com/aliaksandryasiukatsis/worklight-macos"
 
   depends_on macos: ">= :sonoma"
   depends_on arch: :arm64

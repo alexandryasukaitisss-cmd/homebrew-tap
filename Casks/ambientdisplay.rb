@@ -2,10 +2,10 @@ cask "ambientdisplay" do
   version "0.3.0"
   sha256 "1408e686c8e6a94a149160adde24e3b1ee68dc48f55f5efe7eb3c9e297e36669"
 
-  url "https://github.com/alexandryasukaitisss-cmd/ambient-display-macos/releases/download/v#{version}/AmbientDisplay-#{version}-macos-arm64.zip"
+  url "https://github.com/aliaksandryasiukatsis/ambient-display-macos/releases/download/v#{version}/AmbientDisplay-#{version}-macos-arm64.zip"
   name "AmbientDisplay"
   desc "Webcam-based hardware DDC auto-brightness for external monitors on macOS via BetterDisplay"
-  homepage "https://github.com/alexandryasukaitisss-cmd/ambient-display-macos"
+  homepage "https://github.com/aliaksandryasiukatsis/ambient-display-macos"
 
   depends_on macos: ">= :sonoma"
   depends_on arch: :arm64

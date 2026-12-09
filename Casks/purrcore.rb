@@ -2,10 +2,10 @@ cask "purrcore" do
   version "0.8.0"
   sha256 "8e9cd7c65cb1adfcbe1ecf10234f8c171eb0e01f7b4c75835443c19b8c7f4ca5"
 
-  url "https://github.com/alexandryasukaitisss-cmd/purrcore/releases/download/v#{version}/PurrCore-#{version}-macos-arm64.zip"
+  url "https://github.com/aliaksandryasiukatsis/purrcore/releases/download/v#{version}/PurrCore-#{version}-macos-arm64.zip"
   name "PurrCore"
   desc "Keep your own pet in your macOS menu bar + CPU/GPU/RAM/SSD, USB-C/EDID & Services/Tunnels monitor"
-  homepage "https://github.com/alexandryasukaitisss-cmd/purrcore"
+  homepage "https://github.com/aliaksandryasiukatsis/purrcore"
 
   depends_on macos: ">= :sonoma"
   depends_on arch: :arm64

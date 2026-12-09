@@ -2,10 +2,10 @@ cask "cadence" do
   version "0.4.2"
   sha256 "d60d40efb7b23f5bf15d973352cfeb6016a3304e85d175f0e0ef71ba237e3fe5"
 
-  url "https://github.com/alexandryasukaitisss-cmd/cadence-macos/releases/download/v#{version}/Cadence-#{version}-macos-arm64.zip"
+  url "https://github.com/aliaksandryasiukatsis/cadence-macos/releases/download/v#{version}/Cadence-#{version}-macos-arm64.zip"
   name "Cadence"
   desc "Native macOS workspace for Apple Music and RSS podcasts with unified queue"
-  homepage "https://github.com/alexandryasukaitisss-cmd/cadence-macos"
+  homepage "https://github.com/aliaksandryasiukatsis/cadence-macos"
 
   depends_on macos: ">= :sonoma"
   depends_on arch: :arm64
