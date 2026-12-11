@@ -1,6 +1,6 @@
 # Homebrew Tap
 
-Official Homebrew Cask tap for native, local-first macOS apps built in Swift (Apple Silicon; `raptor-macos` also supports Intel).
+Official Homebrew Cask tap for native, local-first macOS apps built in Swift (Apple Silicon).
 
 ## Install any app in one command
 
@@ -10,7 +10,6 @@ brew tap aliaksandryasiukatsis/tap
 
 | Cask | App | Description | Install |
 | --- | --- | --- | --- |
-| `raptor-macos` | [Raptor](https://github.com/aliaksandryasiukatsis/raptor-macos) | Calm native companion for [Rex](https://www.superlogical.com/rex) terminals, Hermes Agent & local LLMs (`⌘J` to blocked panels) | `brew install --cask aliaksandryasiukatsis/tap/raptor-macos` |
 | `purrcore` | [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) | Menu bar CPU, RAM & per-core monitor with a running cat (0 idle wakeups) | `brew install --cask aliaksandryasiukatsis/tap/purrcore` |
 | `cadence` | [Cadence](https://github.com/aliaksandryasiukatsis/cadence-macos) | Fast native Apple Music menu bar controller with lyrics & favorites | `brew install --cask aliaksandryasiukatsis/tap/cadence` |
 | `worklight` | [WorkLight](https://github.com/aliaksandryasiukatsis/worklight-macos) | On-Air / Busy Light controller for Home Assistant RGB lamps + CoreAudio auto-busy | `brew install --cask aliaksandryasiukatsis/tap/worklight` |
